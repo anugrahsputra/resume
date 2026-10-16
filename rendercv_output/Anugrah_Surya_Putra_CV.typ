@@ -130,19 +130,21 @@ Mobile Engineer with 2+ years of experience in #strong[Flutter] and #strong[Kotl
 
   ],
   main-column-second-row: [
-    - Sole mobile engineer for BRIK's internal #strong[Flutter] apps, covering six field roles across logistics operations. Own architecture, delivery, and production support with no other mobile engineer on the team.
+    - Sole mobile developer responsible for modernizing and maintaining a production #strong[Flutter] application for field operations across multiple sites. Lead architectural refactoring, offline-first data management, feature delivery, and automated testing while maintaining ongoing production releases.
 
-    - Leading a phased rewrite from page-based code to #strong[feature-first modules], each role isolated behind its own #strong[Bloc] layer, #strong[Drift] store, and route table. Shipped the first modules to production across two major releases, with the rest moving over one at a time rather than in a single cutover.
+    - Restructured a legacy #strong[Flutter] codebase into role-based modules supporting five operational teams. Shipped three of the five role modules across two major releases while continuing development on the remaining modules.
 
-    - Rebuilt a core operations flow as an offline-first module. Wrote the #strong[WebSockets] client for on-site hardware with per-request reply matching, timeouts, and token refresh on reconnect, falling back to REST-only manual entry when the link drops. Edits send only changed fields, and offline writes reach the server in order once back online. Covered by 300+ module tests.
+    - Redesigned local data persistence with SQLite and Drift, implementing queued synchronization with retry and backoff to support reliable field operations under intermittent network connectivity.
 
-    - Designed the #strong[offline-first sync layer] around #strong[Drift] for local persistence and an #strong[outbox queue] that replays writes once connectivity returns. Built background #strong[GPS tracking] on a foreground service with its own retry queue, hardened against OEM battery killers on MIUI devices.
+    - Built multi-step workflows with offline data capture, queued photo uploads, and locally persisted drafts that survive application termination and restart.
 
-    - Own the release pipeline end to end. #strong[Bitbucket Pipelines] for build and test with tests gating every build, #strong[Google Play Console] for store releases, #strong[Shorebird] for over-the-air patches. Shipped 20+ store releases and 30+ OTA patches, cutting hotfix delivery from days to same-day without store review.
+    - Implemented live weighing screens over a Socket.IO connection and offline-capable inspection workflows for operational personnel.
 
-    - Cut startup and runtime cost by removing double JSON parsing in the response layer, adding #strong[HTTP\/2] connection pooling, and deferring non-critical init off the launch path. Moved photo and video processing into #strong[FFmpeg] background tasks to stop camera stalls and ANRs on low-end devices.
+    - Delivered 116 releases over 14 months, including 81 over-the-air patches through #strong[Shorebird].
 
-    - Instrumented the app with #strong[Sentry], added #strong[Maestro] E2E coverage on critical user flows, and work directly with field users to turn their reports into fixes.
+    - Expanded the test suite from 5 test files to 166 and implemented 18 end-to-end test flows with Maestro.
+
+    - Built a multi-agent workflow with Claude Code and Codex, separating planning, implementation, and code review across dedicated agents. Authored the repository's `AGENTS.md` to define architecture conventions, testing requirements, and commit rules for consistent agent execution.
 
   ],
 )
