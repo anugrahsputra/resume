@@ -57,25 +57,28 @@
         <p>Aug 2025 – present</p>
         <ul>
         <li>
-        <p>Sole mobile developer responsible for modernizing and maintaining a production <strong>Flutter</strong> application for field operations across multiple sites. Lead architectural refactoring, offline-first data management, feature delivery, and automated testing while maintaining ongoing production releases.</p>
+        <p>Sole mobile developer of BRIK Hub, a production <strong>Flutter</strong> app used daily by drivers, sales, security, weighbridge operators, and QC technicians. Own architecture, features, releases, monitoring, and support.</p>
         </li>
         <li>
-        <p>Restructured a legacy <strong>Flutter</strong> codebase into role-based modules supporting five operational teams. Shipped three of the five role modules across two major releases while continuing development on the remaining modules.</p>
+        <p>Initiated and completed a rewrite of the legacy codebase into five role-based modules while the app stayed in daily use, then removed the legacy code in release 4.0.0.</p>
         </li>
         <li>
-        <p>Redesigned local data persistence with SQLite and Drift, implementing queued synchronization with retry and backoff to support reliable field operations under intermittent network connectivity.</p>
+        <p>Halved the share of daily users hitting a crash, from 1.74% before I joined to 0.84%, and cut 90th-percentile app start time by 15%.</p>
         </li>
         <li>
-        <p>Built multi-step workflows with offline data capture, queued photo uploads, and locally persisted drafts that survive application termination and restart.</p>
+        <p>Replaced an unreliable offline mode with an offline-first design on SQLite and Drift, using queued sync with retry and backoff. Drivers can complete delivery reports without signal, and drafts and photos survive app restarts.</p>
         </li>
         <li>
         <p>Implemented live weighing screens over a Socket.IO connection and offline-capable inspection workflows for operational personnel.</p>
         </li>
         <li>
-        <p>Delivered 116 releases over 14 months, including 81 over-the-air patches through <strong>Shorebird</strong>.</p>
+        <p>Delivered 151 releases over 16 months, including 106 over-the-air patches through <strong>Shorebird</strong>. One urgent fix shipped 52 minutes after it was reported.</p>
         </li>
         <li>
-        <p>Expanded the test suite from 5 test files to 166 and implemented 18 end-to-end test flows with Maestro.</p>
+        <p>Expanded the test suite from 5 test files to 336 (2,779 tests), made it a required step in <strong>CI/CD</strong>, and implemented 27 end-to-end test flows with Maestro.</p>
+        </li>
+        <li>
+        <p>Introduced error and performance monitoring with Sentry and <strong>Firebase</strong> Performance, with the user role and app version attached to each error.</p>
         </li>
         <li>
         <p>Built a multi-agent workflow with Claude Code and Codex, separating planning, implementation, and code review across dedicated agents. Authored the repository's <code>AGENTS.md</code> to define architecture conventions, testing requirements, and commit rules for consistent agent execution.</p>

@@ -32,13 +32,14 @@ cv:
         end_date: present
         location: South Jakarta, Jakarta
         highlights:
-          - "Sole mobile developer responsible for modernizing and maintaining a production Flutter application for field operations across multiple sites. Lead architectural refactoring, offline-first data management, feature delivery, and automated testing while maintaining ongoing production releases."
-          - "Restructured a legacy Flutter codebase into role-based modules supporting five operational teams. Shipped three of the five role modules across two major releases while continuing development on the remaining modules."
-          - "Redesigned local data persistence with SQLite and Drift, implementing queued synchronization with retry and backoff to support reliable field operations under intermittent network connectivity."
-          - "Built multi-step workflows with offline data capture, queued photo uploads, and locally persisted drafts that survive application termination and restart."
+          - "Sole mobile developer of BRIK Hub, a production Flutter app used daily by drivers, sales, security, weighbridge operators, and QC technicians. Own architecture, features, releases, monitoring, and support."
+          - "Initiated and completed a rewrite of the legacy codebase into five role-based modules while the app stayed in daily use, then removed the legacy code in release 4.0.0."
+          - "Halved the share of daily users hitting a crash, from 1.74% before I joined to 0.84%, and cut 90th-percentile app start time by 15%."
+          - "Replaced an unreliable offline mode with an offline-first design on SQLite and Drift, using queued sync with retry and backoff. Drivers can complete delivery reports without signal, and drafts and photos survive app restarts."
           - "Implemented live weighing screens over a Socket.IO connection and offline-capable inspection workflows for operational personnel."
-          - "Delivered 116 releases over 14 months, including 81 over-the-air patches through Shorebird."
-          - "Expanded the test suite from 5 test files to 166 and implemented 18 end-to-end test flows with Maestro."
+          - "Delivered 151 releases over 16 months, including 106 over-the-air patches through Shorebird. One urgent fix shipped 52 minutes after it was reported."
+          - "Expanded the test suite from 5 test files to 336 (2,779 tests), made it a required step in CI/CD, and implemented 27 end-to-end test flows with Maestro."
+          - "Introduced error and performance monitoring with Sentry and Firebase Performance, with the user role and app version attached to each error."
           - "Built a multi-agent workflow with Claude Code and Codex, separating planning, implementation, and code review across dedicated agents. Authored the repository's `AGENTS.md` to define architecture conventions, testing requirements, and commit rules for consistent agent execution."
 
       - company: PT. Semesta Arus Technology
